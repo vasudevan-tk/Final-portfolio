@@ -1,0 +1,16 @@
+{
+  "name": "vasudevan-portfolio",
+  "version": "1.0.0",
+  "description": "Premium Developer Portfolio for Vasudevan T K",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server -p 3000"
+  },
+  "keywords": [
+    "portfolio",
+    "linux",
+    "azure"
+  ],
+  "author": "Vasudevan T K",
+  "license": "ISC"
+}

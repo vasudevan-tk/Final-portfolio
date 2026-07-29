@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vasudevan T K | Linux Administrator & Cloud Engineer</title>
+  <meta name="description" content="Portfolio of Vasudevan T K, an aspiring IT professional specializing in Linux server administration and Microsoft Azure cloud infrastructure.">
+  <meta name="keywords" content="Linux Admin, Cloud Engineer, System Administrator, Azure, Bash Scripting, Ubuntu, Vasudevan, Portfolio">
+  <meta name="author" content="Vasudevan T K">
+
+  <!-- OpenGraph Metadata for social sharing -->
+  <meta property="og:title" content="Vasudevan T K | Linux & Cloud Engineer">
+  <meta property="og:description" content="Portfolio of Vasudevan T K, an aspiring IT professional specializing in Linux server administration and Microsoft Azure.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1629654297299-c8506221ca97?q=80&w=600&auto=format&fit=crop">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Blur Accents -->
+  <div class="bg-accent accent-1"></div>
+  <div class="bg-accent accent-2"></div>
+
+  <!-- Header Navigation -->
+  <header id="header">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-symbol">&gt;_</span>
+        <span class="logo-text">tkvasudevan</span>
+      </a>
+      
+      <button class="mobile-nav-toggle" aria-label="Toggle Navigation" aria-expanded="false" id="mobile-toggle">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="Vasudevan_T_K_Resume.png" download class="nav-link">Resume</a></li>
+          <li><a href="#contact" class="nav-link nav-btn-contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero & Console Section -->
+  <section class="hero-section" id="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <span class="badge">Ready to Deploy</span>
+        <h1 class="hero-title">
+          Linux Administrator <br>
+          <span class="gradient-text">&amp; Cloud Engineer</span>
+        </h1>
+        <p class="hero-subtitle">
+          I build, automate, and manage secure server environments on-premises and in Microsoft Azure. Focused on high-uptime systems and automation workflows.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="Vasudevan_T_K_Resume.png" download class="btn btn-secondary">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Resume
+          </a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://www.linkedin.com/in/vasudevan-t-k-341498348" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            <span>LinkedIn</span>
+          </a>
+          <a href="mailto:tkvasudeven@gmail.com" class="social-icon" aria-label="Email">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            <span>Email</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Interactive Linux Web Terminal -->
+      <div class="terminal-wrapper">
+        <div class="terminal-header">
+          <div class="terminal-controls">
+            <span class="control close"></span>
+            <span class="control minimize"></span>
+            <span class="control maximize"></span>
+          </div>
+          <div class="terminal-title">bash - guest@tkvasudevan.dev</div>
+          <div class="terminal-status">
+            <span class="status-indicator"></span> Online
+          </div>
+        </div>
+        <div class="terminal-body" id="terminal-body">
+          <div class="terminal-output">
+            <p class="text-comment"># Welcome to Vasudevan's Interactive Shell (v1.0.0)</p>
+            <p class="text-comment"># Type 'help' to see available commands or click the buttons below.</p>
+            <p>&nbsp;</p>
+          </div>
+          <div class="terminal-prompt-line">
+            <span class="prompt-user">guest@tkvas</span><span class="prompt-char">:~$</span>
+            <input type="text" id="terminal-input" class="terminal-input" autocomplete="off" autofocus placeholder="Type a command...">
+          </div>
+        </div>
+        <div class="terminal-quick-buttons">
+          <button class="terminal-btn" data-cmd="help">help</button>
+          <button class="terminal-btn" data-cmd="about">about</button>
+          <button class="terminal-btn" data-cmd="skills">skills</button>
+          <button class="terminal-btn" data-cmd="projects">projects</button>
+          <button class="terminal-btn" data-cmd="experience">experience</button>
+          <button class="terminal-btn" data-cmd="clear">clear</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section" id="about">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">01 // Profile</span>
+        <h2 class="section-title">About Me</h2>
+        <div class="header-line"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card glass">
+          <h3>Career Objective</h3>
+          <p>
+            Aspiring IT professional ready to start my career in Linux server administration and cloud computing. Skilled in Microsoft Azure services and basic Linux server management, including file system navigation, user management, and service monitoring. Eager to learn, grow, and contribute to real-world IT projects as part of a dynamic team.
+          </p>
+          <div class="about-badges">
+            <div class="mini-badge"><span class="bullet cyan"></span> Linux Administration</div>
+            <div class="mini-badge"><span class="bullet blue"></span> Azure Cloud</div>
+            <div class="mini-badge"><span class="bullet green"></span> Bash Automation</div>
+            <div class="mini-badge"><span class="bullet purple"></span> Server Monitoring</div>
+          </div>
+        </div>
+
+        <div class="about-card glass highlights-card">
+          <h3>Core Philosophy</h3>
+          <div class="highlight-item">
+            <div class="highlight-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+            </div>
+            <div class="highlight-text">
+              <h4>Server Reliability</h4>
+              <p>Ensuring system services are configured properly, updated regularly, and monitored constantly for uptime.</p>
+            </div>
+          </div>
+
+          <div class="highlight-item">
+            <div class="highlight-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            </div>
+            <div class="highlight-text">
+              <h4>Automation First</h4>
+              <p>Replacing repetitive server management tasks (like bulk user creation) with reliable Bash scripts.</p>
+            </div>
+          </div>
+
+          <div class="highlight-item">
+            <div class="highlight-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><cloud opacity="1"></cloud><path d="M17.5 19A3.5 3.5 0 0 0 21 15.5c0-2.79-2.54-4.5-5-4.5-.42 0-.83.07-1.22.2A6 6 0 0 0 3 11.5c0 3.59 3.41 6.5 7 6.5"></path><path d="M12 18v-9"></path><polyline points="15 12 12 9 9 12"></polyline></svg>
+            </div>
+            <div class="highlight-text">
+              <h4>Cloud Adaptability</h4>
+              <p>Leveraging Cloud Infrastructure (Azure Virtual Machines, Blob Storage, Virtual Networks) to design hybrid scalable architectures.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills-section" id="skills">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">02 // Capabilities</span>
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="header-line"></div>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Linux Administration -->
+        <div class="skill-category glass">
+          <div class="skill-category-header">
+            <div class="category-icon linux-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="15" x2="23" y2="15"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="15" x2="4" y2="15"></line></svg>
+            </div>
+            <h3>Linux Administration</h3>
+          </div>
+          <ul class="skill-list">
+            <li><span>Ubuntu Server</span> <span class="skill-level">Advanced</span></li>
+            <li><span>User & Group Management</span> <span class="skill-level">Intermediate</span></li>
+            <li><span>File Permissions & Ownership</span> <span class="skill-level">Intermediate</span></li>
+            <li><span>SSH & SFTP Access</span> <span class="skill-level">Intermediate</span></li>
+            <li><span>LVM Disk Partitioning</span> <span class="skill-level">Basic</span></li>
+          </ul>
+        </div>
+
+        <!-- Cloud Computing -->
+        <div class="skill-category glass">
+          <div class="skill-category-header">
+            <div class="category-icon cloud-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
+            </div>
+            <h3>Cloud Infrastructure</h3>
+          </div>
+          <ul class="skill-list">
+            <li><span>Microsoft Azure VM</span> <span class="skill-level">Intermediate</span></li>
+            <li><span>Azure Storage Account</span> <span class="skill-level">Intermediate</span></li>
+            <li><span>Virtual Network (VNet)</span> <span class="skill-level">Basic</span></li>
+            <li><span>IAM & RBAC Security</span> <span class="skill-level">Intermediate</span></li>
+            <li><span>Azure Monitor</span> <span class="skill-level">Basic</span></li>
+          </ul>
+        </div>
+
+        <!-- Scripting & Management -->
+        <div class="skill-category glass">
+          <div class="skill-category-header">
+            <div class="category-icon code-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            </div>
+            <h3>Scripting & Monitoring</h3>
+          </div>
+          <ul class="skill-list">
+            <li><span>Bash Shell Scripting</span> <span class="skill-level">Intermediate</span></li>
+            <li><span>Cron Job Automation</span> <span class="skill-level">Intermediate</span></li>
+            <li><span>Service Monitoring (Nginx/MySQL)</span> <span class="skill-level">Intermediate</span></li>
+            <li><span>Process Monitoring (top/htop)</span> <span class="skill-level">Intermediate</span></li>
+            <li><span>Package Management (APT)</span> <span class="skill-level">Advanced</span></li>
+          </ul>
+        </div>
+
+        <!-- Networking & Security -->
+        <div class="skill-category glass">
+          <div class="skill-category-header">
+            <div class="category-icon net-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="12" x2="2" y2="12"></line><path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"></path><line x1="6" y1="16" x2="6.01" y2="16"></line><line x1="10" y1="16" x2="10.01" y2="16"></line></svg>
+            </div>
+            <h3>Networking & Security</h3>
+          </div>
+          <ul class="skill-list">
+            <li><span>IP Configuration</span> <span class="skill-level">Basic</span></li>
+            <li><span>Basic Firewalls (UFW, iptables)</span> <span class="skill-level">Intermediate</span></li>
+            <li><span>Ping, Traceroute Diagnostics</span> <span class="skill-level">Intermediate</span></li>
+            <li><span>MySQL User & Grant Privileges</span> <span class="skill-level">Intermediate</span></li>
+            <li><span>Secure SFTP Configuration</span> <span class="skill-level">Intermediate</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects-section" id="projects">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">03 // Creations</span>
+        <h2 class="section-title">Projects</h2>
+        <div class="header-line"></div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card glass">
+          <div class="project-badge">Bash Scripting / Linux</div>
+          <div class="project-content">
+            <h3 class="project-title">Automated Linux User & Group Management</h3>
+            <p class="project-description">
+              Developed a robust Bash script designed to automate the onboarding process of employees by creating users and groups in bulk. Reduces administrator overhead and avoids manual human errors.
+            </p>
+            <ul class="project-features">
+              <li>Reads username, group assignment, and passwords from input file.</li>
+              <li>Automatically creates missing groups and assigns users.</li>
+              <li>Sets home directory structures and forces initial password changes.</li>
+              <li>Validated user creations dynamically using <code>id</code> and <code>getent</code> commands.</li>
+            </ul>
+            <div class="project-tech">
+              <span>Bash</span>
+              <span>Ubuntu</span>
+              <span>Automation</span>
+              <span>Linux Security</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card glass">
+          <div class="project-badge">Cloud / Azure / Storage</div>
+          <div class="project-content">
+            <h3 class="project-title">Secure File Storage System using Azure Blob</h3>
+            <p class="project-description">
+              Implemented a secure, cloud-based file repository system using Azure Blob Storage. Focused on securing sensitive enterprise data using role-based access control and token security.
+            </p>
+            <ul class="project-features">
+              <li>Configured Azure Blob Storage containers with private access tiers.</li>
+              <li>Implemented secure temporary data sharing using SAS (Shared Access Signature) tokens.</li>
+              <li>Configured Azure RBAC (Role-Based Access Control) to assign narrow download/upload rights.</li>
+              <li>Tested and automated uploads using the Azure Portal interface and Azure CLI commands.</li>
+            </ul>
+            <div class="project-tech">
+              <span>Microsoft Azure</span>
+              <span>Blob Storage</span>
+              <span>RBAC</span>
+              <span>Azure CLI</span>
+              <span>SAS Security</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="experience-section" id="experience">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">04 // Journey</span>
+        <h2 class="section-title">Work Experience</h2>
+        <div class="header-line"></div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Sep 2025 - Oct 2025</div>
+          <div class="timeline-content glass">
+            <span class="timeline-tag">Internship</span>
+            <h3>Server Admin Intern</h3>
+            <h4 class="company-name">Spiegel Technology, Madurai</h4>
+            <p>
+              Acquired hands-on experience in server administration, user management, and cloud storage systems during a structured internship. Key achievements:
+            </p>
+            <ul>
+              <li><strong>Nginx Server Deployment:</strong> Configured and deployed a fully functional demo web server on Ubuntu utilizing an LNMP (Linux, Nginx, MySQL, PHP) stack for localized application testing.</li>
+              <li><strong>Secure Access Control:</strong> Configured secure SFTP connections and custom MySQL user setups with explicit database privileges and folder owners.</li>
+              <li><strong>LVM Management:</strong> Gained proficiency in Logical Volume Manager (LVM) disk partitioning, resizing partitions, and setting up file systems.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education & Certification Section -->
+  <section class="education-section" id="education">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">05 // Qualifications</span>
+        <h2 class="section-title">Education & Certifications</h2>
+        <div class="header-line"></div>
+      </div>
+
+      <div class="edu-cert-grid">
+        <!-- Education Column -->
+        <div class="edu-col">
+          <h3 class="subsection-title">Education</h3>
+          <div class="edu-card glass">
+            <div class="edu-year">Aug 2022 - Apr 2025</div>
+            <h4>B.Sc. Computer Science</h4>
+            <span class="edu-inst">Sourashtra College, Madurai</span>
+            <div class="score-badge">Score: 73.05%</div>
+          </div>
+
+          <div class="edu-card glass">
+            <div class="edu-year">Jun 2021 - May 2022</div>
+            <h4>HSC (Higher Secondary Certificate)</h4>
+            <span class="edu-inst">Pasumalai Higher Secondary School, Madurai</span>
+            <div class="score-badge">Score: 71.66%</div>
+          </div>
+        </div>
+
+        <!-- Certifications Column -->
+        <div class="cert-col">
+          <h3 class="subsection-title">Certifications</h3>
+          <div class="cert-card glass">
+            <div class="cert-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            </div>
+            <div class="cert-details">
+              <h4>Azure Cloud Training</h4>
+              <span class="cert-duration">3 Months Program</span>
+              <p>In-depth, hands-on training focusing on core Microsoft Azure services, cloud networking, monitoring, and IAM administration.</p>
+              <div class="cert-badges">
+                <span>Azure VM</span>
+                <span>Virtual Network</span>
+                <span>Storage Accounts</span>
+                <span>IAM/RBAC</span>
+                <span>Azure Monitor</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section" id="contact">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">06 // Connect</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="header-line"></div>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Direct contact details -->
+        <div class="contact-info">
+          <h3>Let's collaborate on your next server or cloud project!</h3>
+          <p>I am seeking entry-level roles in Linux Server Administration, Cloud Engineering, or DevOps support. Reach out via email, phone, or LinkedIn.</p>
+
+          <div class="info-items">
+            <div class="info-item">
+              <div class="info-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div class="info-text">
+                <span class="info-label">Email</span>
+                <a href="mailto:tkvasudeven@gmail.com" class="info-value">tkvasudeven@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <div class="info-text">
+                <span class="info-label">Mobile</span>
+                <a href="tel:+919500497045" class="info-value">+91 9500497045</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 0-10 10c0 5.25 4.2 9.4 9 9.92V14h-3v-4h3V8c0-3 1.8-4.5 4.5-4.5.9 0 1.8.08 2 .1V7h-2c-1.35 0-1.5.5-1.5 1.5v1.5h3.5l-.5 4h-3v7.92c4.8-.52 9-4.67 9-9.92A10 10 0 0 0 12 2z"></path></svg>
+              </div>
+              <div class="info-text">
+                <span class="info-label">Location</span>
+                <span class="info-value">Madurai, Tamil Nadu, India</span>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </div>
+              <div class="info-text">
+                <span class="info-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/vasudevan-t-k-341498348" target="_blank" rel="noopener" class="info-value">Vasudevan T K</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <form class="contact-form glass" id="contact-form" action="https://formsubmit.co/tkvasudeven@gmail.com" method="POST">
+          <!-- Hidden inputs for FormSubmit configurations -->
+          <input type="hidden" name="_subject" value="New Portfolio Message!">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" required placeholder="John Doe">
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" required placeholder="john@example.com">
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" required placeholder="Inquiry about Server/Cloud role">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Hi Vasudevan, I reviewed your portfolio..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit">Send Message</button>
+          <div class="form-feedback" id="form-feedback"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <p class="footer-copy">&copy; 2026 Vasudevan T K. All Rights Reserved.</p>
+      <div class="footer-meta">
+        <span>Designed with &lt;3 for Linux &amp; Azure</span>
+        <a href="#hero" class="scroll-top-btn" aria-label="Scroll to top">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
